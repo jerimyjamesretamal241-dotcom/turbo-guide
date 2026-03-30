@@ -1,0 +1,205 @@
+[
+    {
+        "city_code": "021501",
+        "city_name": "Abulug",
+        "province_code": "0215",
+        "psgc_code": "021501000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021502",
+        "city_name": "Alcala",
+        "province_code": "0215",
+        "psgc_code": "021502000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021503",
+        "city_name": "Allacapan",
+        "province_code": "0215",
+        "psgc_code": "021503000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021504",
+        "city_name": "Amulung",
+        "province_code": "0215",
+        "psgc_code": "021504000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021505",
+        "city_name": "Aparri",
+        "province_code": "0215",
+        "psgc_code": "021505000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021506",
+        "city_name": "Baggao",
+        "province_code": "0215",
+        "psgc_code": "021506000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021507",
+        "city_name": "Ballesteros",
+        "province_code": "0215",
+        "psgc_code": "021507000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021508",
+        "city_name": "Buguey",
+        "province_code": "0215",
+        "psgc_code": "021508000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021509",
+        "city_name": "Calayan",
+        "province_code": "0215",
+        "psgc_code": "021509000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021510",
+        "city_name": "Camalaniugan",
+        "province_code": "0215",
+        "psgc_code": "021510000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021511",
+        "city_name": "Claveria",
+        "province_code": "0215",
+        "psgc_code": "021511000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021512",
+        "city_name": "Enrile",
+        "province_code": "0215",
+        "psgc_code": "021512000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021513",
+        "city_name": "Gattaran",
+        "province_code": "0215",
+        "psgc_code": "021513000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021514",
+        "city_name": "Gonzaga",
+        "province_code": "0215",
+        "psgc_code": "021514000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021515",
+        "city_name": "Iguig",
+        "province_code": "0215",
+        "psgc_code": "021515000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021516",
+        "city_name": "Lal-lo",
+        "province_code": "0215",
+        "psgc_code": "021516000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021517",
+        "city_name": "Lasam",
+        "province_code": "0215",
+        "psgc_code": "021517000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021518",
+        "city_name": "Pamplona",
+        "province_code": "0215",
+        "psgc_code": "021518000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021519",
+        "city_name": "Peñablanca",
+        "province_code": "0215",
+        "psgc_code": "021519000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021520",
+        "city_name": "Piat",
+        "province_code": "0215",
+        "psgc_code": "021520000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021521",
+        "city_name": "Rizal",
+        "province_code": "0215",
+        "psgc_code": "021521000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021522",
+        "city_name": "Sanchez-mira",
+        "province_code": "0215",
+        "psgc_code": "021522000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021523",
+        "city_name": "Santa Ana",
+        "province_code": "0215",
+        "psgc_code": "021523000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021524",
+        "city_name": "Santa Praxedes",
+        "province_code": "0215",
+        "psgc_code": "021524000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021525",
+        "city_name": "Santa Teresita",
+        "province_code": "0215",
+        "psgc_code": "021525000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021526",
+        "city_name": "Santo Niño (Faire)",
+        "province_code": "0215",
+        "psgc_code": "021526000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021527",
+        "city_name": "Solana",
+        "province_code": "0215",
+        "psgc_code": "021527000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021528",
+        "city_name": "Tuao",
+        "province_code": "0215",
+        "psgc_code": "021528000",
+        "region_desc": "02"
+    },
+    {
+        "city_code": "021529",
+        "city_name": "Tuguegarao City (Capital)",
+        "province_code": "0215",
+        "psgc_code": "021529000",
+        "region_desc": "02"
+    }
+]

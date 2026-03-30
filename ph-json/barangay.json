@@ -1,0 +1,5741 @@
+[      
+     { "brgy_code": "021501001",
+        "brgy_name": "Alinunu",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501002",
+        "brgy_name": "Bagu",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501003",
+        "brgy_name": "Banguian",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501004",
+        "brgy_name": "Calog Norte",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501005",
+        "brgy_name": "Calog Sur",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501006",
+        "brgy_name": "Canayun",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501007",
+        "brgy_name": "Centro (Pob.)",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501008",
+        "brgy_name": "Dana-Ili",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501009",
+        "brgy_name": "Guiddam",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501010",
+        "brgy_name": "Libertad",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501011",
+        "brgy_name": "Lucban",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501012",
+        "brgy_name": "Pinili",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501013",
+        "brgy_name": "Santa Filomena",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501014",
+        "brgy_name": "Santo Tomas",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501015",
+        "brgy_name": "Siguiran",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501016",
+        "brgy_name": "Simayung",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501017",
+        "brgy_name": "Sirit",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501018",
+        "brgy_name": "San Agustin",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501019",
+        "brgy_name": "San Julian",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021501020",
+        "brgy_name": "Santa Rosa",
+        "city_code": "021501",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502001",
+        "brgy_name": "Abbeg",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502002",
+        "brgy_name": "Afusing Bato",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502003",
+        "brgy_name": "Afusing Daga",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502004",
+        "brgy_name": "Agani",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502005",
+        "brgy_name": "Baculod",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502006",
+        "brgy_name": "Baybayog",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502007",
+        "brgy_name": "Cabuluan",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502008",
+        "brgy_name": "Calantac",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502009",
+        "brgy_name": "Carallangan",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502010",
+        "brgy_name": "Centro Norte (Pob.)",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502011",
+        "brgy_name": "Centro Sur (Pob.)",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502012",
+        "brgy_name": "Dalaoig",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502013",
+        "brgy_name": "Damurog",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502014",
+        "brgy_name": "Jurisdiction",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502015",
+        "brgy_name": "Malalatan",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502016",
+        "brgy_name": "Maraburab",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502017",
+        "brgy_name": "Masin",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502018",
+        "brgy_name": "Pagbangkeruan",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502019",
+        "brgy_name": "Pared",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502020",
+        "brgy_name": "Piggatan",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502021",
+        "brgy_name": "Pinopoc",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502022",
+        "brgy_name": "Pussian",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502023",
+        "brgy_name": "San Esteban",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502024",
+        "brgy_name": "Tamban",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021502025",
+        "brgy_name": "Tupang",
+        "city_code": "021502",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503001",
+        "brgy_name": "Bessang",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503002",
+        "brgy_name": "Binobongan",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503003",
+        "brgy_name": "Bulo",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503004",
+        "brgy_name": "Burot",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503005",
+        "brgy_name": "Capagaran (Brigida)",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503006",
+        "brgy_name": "Capalutan",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503007",
+        "brgy_name": "Capanickian Norte",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503008",
+        "brgy_name": "Capanickian Sur",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503009",
+        "brgy_name": "Cataratan",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503010",
+        "brgy_name": "Centro East (Pob.)",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503011",
+        "brgy_name": "Centro West (Pob.)",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503012",
+        "brgy_name": "Daan-Ili",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503013",
+        "brgy_name": "Dagupan",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503014",
+        "brgy_name": "Dalayap",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503015",
+        "brgy_name": "Gagaddangan",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503016",
+        "brgy_name": "Iringan",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503017",
+        "brgy_name": "Labben",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503018",
+        "brgy_name": "Maluyo",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503019",
+        "brgy_name": "Mapurao",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503020",
+        "brgy_name": "Matucay",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503021",
+        "brgy_name": "Nagattatan",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503022",
+        "brgy_name": "Pacac",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503023",
+        "brgy_name": "San Juan (Maguininango)",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503024",
+        "brgy_name": "Silangan",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503025",
+        "brgy_name": "Tamboli",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503026",
+        "brgy_name": "Tubel",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021503027",
+        "brgy_name": "Utan",
+        "city_code": "021503",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504001",
+        "brgy_name": "Abolo",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504002",
+        "brgy_name": "Agguirit",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504003",
+        "brgy_name": "Alitungtung",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504004",
+        "brgy_name": "Annabuculan",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504005",
+        "brgy_name": "Annafatan",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504006",
+        "brgy_name": "Anquiray",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504007",
+        "brgy_name": "Babayuan",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504008",
+        "brgy_name": "Baccuit",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504009",
+        "brgy_name": "Bacring",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504010",
+        "brgy_name": "Baculud",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504011",
+        "brgy_name": "Balauini",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504012",
+        "brgy_name": "Bauan",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504013",
+        "brgy_name": "Bayabat",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504014",
+        "brgy_name": "Calamagui",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504015",
+        "brgy_name": "Calintaan",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504016",
+        "brgy_name": "Caratacat",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504017",
+        "brgy_name": "Casingsingan Norte",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504018",
+        "brgy_name": "Casingsingan Sur",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504019",
+        "brgy_name": "Catarauan",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504020",
+        "brgy_name": "Centro",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504021",
+        "brgy_name": "Concepcion",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504022",
+        "brgy_name": "Cordova",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504023",
+        "brgy_name": "Dadda",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504024",
+        "brgy_name": "Dafunganay",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504025",
+        "brgy_name": "Dugayung",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504026",
+        "brgy_name": "Estefania",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504027",
+        "brgy_name": "Gabut",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504028",
+        "brgy_name": "Gangauan",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504029",
+        "brgy_name": "Goran",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504030",
+        "brgy_name": "Jurisdiccion",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504031",
+        "brgy_name": "La Suerte",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504032",
+        "brgy_name": "Logung",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504033",
+        "brgy_name": "Magogod",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504034",
+        "brgy_name": "Manalo",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504035",
+        "brgy_name": "Marobbob",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504036",
+        "brgy_name": "Masical",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504037",
+        "brgy_name": "Monte Alegre",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504038",
+        "brgy_name": "Nabbialan",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504039",
+        "brgy_name": "Nagsabaran",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504040",
+        "brgy_name": "Nangalasauan",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504041",
+        "brgy_name": "Nanuccauan",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504042",
+        "brgy_name": "Pacac-Grande",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504043",
+        "brgy_name": "Pacac-Pequeño",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504044",
+        "brgy_name": "Palacu",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504045",
+        "brgy_name": "Palayag",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504046",
+        "brgy_name": "Tana",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021504047",
+        "brgy_name": "Unag",
+        "city_code": "021504",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505001",
+        "brgy_name": "Backiling",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505002",
+        "brgy_name": "Bangag",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505003",
+        "brgy_name": "Binalan",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505004",
+        "brgy_name": "Bisagu",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505005",
+        "brgy_name": "Centro 1 (Pob.)",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505006",
+        "brgy_name": "Centro 2 (Pob.)",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505007",
+        "brgy_name": "Centro 3 (Pob.)",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505008",
+        "brgy_name": "Centro 4 (Pob.)",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505009",
+        "brgy_name": "Centro 5 (Pob.)",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505010",
+        "brgy_name": "Centro 6 (Pob.)",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505011",
+        "brgy_name": "Centro 7 (Pob.)",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505012",
+        "brgy_name": "Centro 8 (Pob.)",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505013",
+        "brgy_name": "Centro 9 (Pob.)",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505014",
+        "brgy_name": "Centro 10 (Pob.)",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505015",
+        "brgy_name": "Centro 11 (Pob.)",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505016",
+        "brgy_name": "Centro 12 (Pob.)",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505017",
+        "brgy_name": "Centro 13 (Pob.)",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505018",
+        "brgy_name": "Centro 14 (Pob.)",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505019",
+        "brgy_name": "Bukig",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505020",
+        "brgy_name": "Bulala Norte",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505021",
+        "brgy_name": "Bulala Sur",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505022",
+        "brgy_name": "Caagaman",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505023",
+        "brgy_name": "Centro 15 (Pob.)",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505024",
+        "brgy_name": "Dodan",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505025",
+        "brgy_name": "Fuga Island",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505026",
+        "brgy_name": "Gaddang",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505027",
+        "brgy_name": "Linao",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505028",
+        "brgy_name": "Mabanguc",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505029",
+        "brgy_name": "Macanaya (Pescaria)",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505030",
+        "brgy_name": "Maura",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505031",
+        "brgy_name": "Minanga",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505032",
+        "brgy_name": "Navagan",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505033",
+        "brgy_name": "Paddaya",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505034",
+        "brgy_name": "Paruddun Norte",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505035",
+        "brgy_name": "Paruddun Sur",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505036",
+        "brgy_name": "Plaza",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505037",
+        "brgy_name": "Punta",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505038",
+        "brgy_name": "San Antonio",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505039",
+        "brgy_name": "Tallungan",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505040",
+        "brgy_name": "Toran",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505041",
+        "brgy_name": "Sanja",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021505042",
+        "brgy_name": "Zinarag",
+        "city_code": "021505",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506001",
+        "brgy_name": "Adaoag",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506002",
+        "brgy_name": "Agaman (Proper)",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506003",
+        "brgy_name": "Alba",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506004",
+        "brgy_name": "Annayatan",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506005",
+        "brgy_name": "Asassi",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506006",
+        "brgy_name": "Asinga-Via",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506007",
+        "brgy_name": "Awallan",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506008",
+        "brgy_name": "Bacagan",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506009",
+        "brgy_name": "Bagunot",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506011",
+        "brgy_name": "Barsat East",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506012",
+        "brgy_name": "Barsat West",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506013",
+        "brgy_name": "Bitag Grande",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506014",
+        "brgy_name": "Bitag Pequeño",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506015",
+        "brgy_name": "Bunugan",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506016",
+        "brgy_name": "Canagatan",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506017",
+        "brgy_name": "Carupian",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506018",
+        "brgy_name": "Catugay",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506019",
+        "brgy_name": "Poblacion (Centro)",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506020",
+        "brgy_name": "Dabbac Grande",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506021",
+        "brgy_name": "Dalin",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506022",
+        "brgy_name": "Dalla",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506023",
+        "brgy_name": "Hacienda Intal",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506024",
+        "brgy_name": "Ibulo",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506025",
+        "brgy_name": "Imurong",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506026",
+        "brgy_name": "J. Pallagao",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506027",
+        "brgy_name": "Lasilat",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506028",
+        "brgy_name": "Masical",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506029",
+        "brgy_name": "Mocag",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506030",
+        "brgy_name": "Nangalinan",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506031",
+        "brgy_name": "Remus",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506032",
+        "brgy_name": "San Antonio",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506033",
+        "brgy_name": "San Francisco",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506034",
+        "brgy_name": "San Isidro",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506035",
+        "brgy_name": "San Jose",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506036",
+        "brgy_name": "San Miguel",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506037",
+        "brgy_name": "San Vicente",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506038",
+        "brgy_name": "Santa Margarita",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506039",
+        "brgy_name": "Santor",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506040",
+        "brgy_name": "Taguing",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506041",
+        "brgy_name": "Taguntungan",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506042",
+        "brgy_name": "Tallang",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506043",
+        "brgy_name": "Temblique",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506044",
+        "brgy_name": "Taytay",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506045",
+        "brgy_name": "Tungel",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506046",
+        "brgy_name": "Mabini",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506047",
+        "brgy_name": "Agaman Norte",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506048",
+        "brgy_name": "Agaman Sur",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021506049",
+        "brgy_name": "C. Verzosa ((Valley Cove*)",
+        "city_code": "021506",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507001",
+        "brgy_name": "Ammubuan",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507002",
+        "brgy_name": "Baran",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507003",
+        "brgy_name": "Cabaritan East",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507004",
+        "brgy_name": "Cabaritan West",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507005",
+        "brgy_name": "Cabayu",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507006",
+        "brgy_name": "Cabuluan East",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507007",
+        "brgy_name": "Cabuluan West",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507008",
+        "brgy_name": "Centro East (Pob.)",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507009",
+        "brgy_name": "Centro West (Pob.)",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507010",
+        "brgy_name": "Fugu",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507012",
+        "brgy_name": "Mabuttal East",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507013",
+        "brgy_name": "Mabuttal West",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507014",
+        "brgy_name": "Nararagan",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507015",
+        "brgy_name": "Palloc",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507017",
+        "brgy_name": "Payagan East",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507018",
+        "brgy_name": "Payagan West",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507019",
+        "brgy_name": "San Juan",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507020",
+        "brgy_name": "Santa Cruz",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021507021",
+        "brgy_name": "Zitanga",
+        "city_code": "021507",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508001",
+        "brgy_name": "Ballang",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508002",
+        "brgy_name": "Balza",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508003",
+        "brgy_name": "Cabaritan",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508004",
+        "brgy_name": "Calamegatan",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508005",
+        "brgy_name": "Centro (Pob.)",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508006",
+        "brgy_name": "Centro West",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508007",
+        "brgy_name": "Dalaya",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508008",
+        "brgy_name": "Fula",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508009",
+        "brgy_name": "Leron",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508010",
+        "brgy_name": "Antiporda",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508011",
+        "brgy_name": "Maddalero",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508012",
+        "brgy_name": "Mala Este",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508013",
+        "brgy_name": "Mala Weste",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508014",
+        "brgy_name": "Minanga Este",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508015",
+        "brgy_name": "Paddaya Este",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508016",
+        "brgy_name": "Pattao",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508018",
+        "brgy_name": "Quinawegan",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508019",
+        "brgy_name": "Remebella",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508020",
+        "brgy_name": "San Isidro",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508021",
+        "brgy_name": "Santa Isabel",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508022",
+        "brgy_name": "Santa Maria",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508023",
+        "brgy_name": "Tabbac",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508024",
+        "brgy_name": "Villa Cielo",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508025",
+        "brgy_name": "Alucao Weste (San Lorenzo*)",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508026",
+        "brgy_name": "Minanga Weste",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508027",
+        "brgy_name": "Paddaya Weste",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508028",
+        "brgy_name": "San Juan",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508029",
+        "brgy_name": "San Vicente",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508030",
+        "brgy_name": "Villa Gracia",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021508031",
+        "brgy_name": "Villa Leonora",
+        "city_code": "021508",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021509001",
+        "brgy_name": "Cabudadan",
+        "city_code": "021509",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021509002",
+        "brgy_name": "Balatubat",
+        "city_code": "021509",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021509003",
+        "brgy_name": "Dadao",
+        "city_code": "021509",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021509004",
+        "brgy_name": "Dibay",
+        "city_code": "021509",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021509005",
+        "brgy_name": "Dilam",
+        "city_code": "021509",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021509006",
+        "brgy_name": "Magsidel",
+        "city_code": "021509",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021509007",
+        "brgy_name": "Naguilian",
+        "city_code": "021509",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021509008",
+        "brgy_name": "Poblacion",
+        "city_code": "021509",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021509009",
+        "brgy_name": "Babuyan Claro",
+        "city_code": "021509",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021509010",
+        "brgy_name": "Centro II",
+        "city_code": "021509",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021509011",
+        "brgy_name": "Dalupiri",
+        "city_code": "021509",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021509012",
+        "brgy_name": "Minabel",
+        "city_code": "021509",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510001",
+        "brgy_name": "Abagao",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510002",
+        "brgy_name": "Afunan Cabayu",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510003",
+        "brgy_name": "Agusi",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510004",
+        "brgy_name": "Alilinu",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510005",
+        "brgy_name": "Baggao",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510006",
+        "brgy_name": "Bantay",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510007",
+        "brgy_name": "Bulala",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510009",
+        "brgy_name": "Casili Norte",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510010",
+        "brgy_name": "Catotoran Norte",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510011",
+        "brgy_name": "Centro Norte (Pob.)",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510012",
+        "brgy_name": "Centro Sur (Pob.)",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510013",
+        "brgy_name": "Cullit",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510014",
+        "brgy_name": "Dacal-Lafugu",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510015",
+        "brgy_name": "Dammang Norte (Joaquin de la Cruz*)",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510016",
+        "brgy_name": "Dugo",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510017",
+        "brgy_name": "Fusina",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510018",
+        "brgy_name": "Gang-ngo",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510019",
+        "brgy_name": "Jurisdiction",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510020",
+        "brgy_name": "Luec",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510021",
+        "brgy_name": "Minanga",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510022",
+        "brgy_name": "Paragat",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510023",
+        "brgy_name": "Tagum",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510024",
+        "brgy_name": "Tuluttuging",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510025",
+        "brgy_name": "Ziminila",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510026",
+        "brgy_name": "Casili Sur",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510027",
+        "brgy_name": "Catotoran Sur",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510028",
+        "brgy_name": "Dammang Sur (Felipe Tuzon*)",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021510029",
+        "brgy_name": "Sapping",
+        "city_code": "021510",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511001",
+        "brgy_name": "Alimoan",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511002",
+        "brgy_name": "Bacsay Cataraoan Norte",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511003",
+        "brgy_name": "Bacsay Mapulapula",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511004",
+        "brgy_name": "Bilibigao",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511005",
+        "brgy_name": "Buenavista",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511006",
+        "brgy_name": "Cadcadir East",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511007",
+        "brgy_name": "Capanikian",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511008",
+        "brgy_name": "Centro I (Pob.)",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511009",
+        "brgy_name": "Centro II (Pob.)",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511010",
+        "brgy_name": "Culao",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511011",
+        "brgy_name": "Dibalio",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511012",
+        "brgy_name": "Kilkiling",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511013",
+        "brgy_name": "Lablabig",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511014",
+        "brgy_name": "Luzon",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511015",
+        "brgy_name": "Mabnang",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511016",
+        "brgy_name": "Magdalena",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511017",
+        "brgy_name": "Centro VII (Malasin East)",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511018",
+        "brgy_name": "Malilitao",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511019",
+        "brgy_name": "Centro VI (Minanga)",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511020",
+        "brgy_name": "Nagsabaran",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511021",
+        "brgy_name": "Centro IV (Nangasangan)",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511022",
+        "brgy_name": "Pata East",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511023",
+        "brgy_name": "Pinas",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511024",
+        "brgy_name": "Santiago",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511025",
+        "brgy_name": "Santo Tomas",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511026",
+        "brgy_name": "Santa Maria (Surngot)",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511027",
+        "brgy_name": "Tabbugan",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511028",
+        "brgy_name": "Taggat Norte",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511029",
+        "brgy_name": "Union",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511030",
+        "brgy_name": "Bacsay Cataraoan Sur",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511031",
+        "brgy_name": "Cadcadir West",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511032",
+        "brgy_name": "Camalaggoan/D Leaño",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511033",
+        "brgy_name": "Centro III",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511034",
+        "brgy_name": "Centro V (Mina)",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511035",
+        "brgy_name": "Centro VIII (Malasin West)",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511036",
+        "brgy_name": "Pata West",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511037",
+        "brgy_name": "San Antonio (Sayad*/Bimekel*)",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511038",
+        "brgy_name": "San Isidro",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511039",
+        "brgy_name": "San Vicente",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511040",
+        "brgy_name": "Santo Niño (Barbarnis)",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021511041",
+        "brgy_name": "Taggat Sur",
+        "city_code": "021511",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512001",
+        "brgy_name": "Alibago (Villa Maria)",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512002",
+        "brgy_name": "Barangay I (Pob.)",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512003",
+        "brgy_name": "Barangay II (Pob.)",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512006",
+        "brgy_name": "Barangay III (San Roque*)",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512007",
+        "brgy_name": "Divisoria",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512008",
+        "brgy_name": "Inga",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512009",
+        "brgy_name": "Lanna",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512010",
+        "brgy_name": "Lemu Norte",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512011",
+        "brgy_name": "Liwan Norte",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512012",
+        "brgy_name": "Liwan Sur",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512013",
+        "brgy_name": "Maddarulug Norte",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512014",
+        "brgy_name": "Magalalag East",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512015",
+        "brgy_name": "Maracuru",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512019",
+        "brgy_name": "Barangay IV (Pob.)",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512020",
+        "brgy_name": "Roma Norte",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512021",
+        "brgy_name": "Barangay III-A",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512022",
+        "brgy_name": "Batu",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512023",
+        "brgy_name": "Lemu Sur",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512024",
+        "brgy_name": "Maddarulug Sur",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512025",
+        "brgy_name": "Magalalag West (San Nicolas*)",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512026",
+        "brgy_name": "Roma Sur",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021512027",
+        "brgy_name": "San Antonio",
+        "city_code": "021512",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513001",
+        "brgy_name": "Abra",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513005",
+        "brgy_name": "Aguiguican",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513006",
+        "brgy_name": "Bangatan Ngagan",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513007",
+        "brgy_name": "Baracaoit",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513008",
+        "brgy_name": "Baraoidan",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513009",
+        "brgy_name": "Barbarit",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513010",
+        "brgy_name": "Basao",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513011",
+        "brgy_name": "Cabayu",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513012",
+        "brgy_name": "Calaoagan Bassit",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513013",
+        "brgy_name": "Calaoagan Dackel",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513014",
+        "brgy_name": "Capiddigan",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513015",
+        "brgy_name": "Capissayan Norte",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513016",
+        "brgy_name": "Capissayan Sur",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513018",
+        "brgy_name": "Casicallan Sur",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513019",
+        "brgy_name": "Casicallan Norte",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513020",
+        "brgy_name": "Centro Norte (Pob.)",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513021",
+        "brgy_name": "Centro Sur (Pob.)",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513022",
+        "brgy_name": "Cullit",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513023",
+        "brgy_name": "Cumao",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513024",
+        "brgy_name": "Cunig",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513025",
+        "brgy_name": "Dummun",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513026",
+        "brgy_name": "Fugu",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513027",
+        "brgy_name": "Ganzano",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513028",
+        "brgy_name": "Guising",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513029",
+        "brgy_name": "Langgan",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513030",
+        "brgy_name": "Lapogan",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513031",
+        "brgy_name": "L. Adviento",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513033",
+        "brgy_name": "Mabuno",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513035",
+        "brgy_name": "Nabaccayan",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513036",
+        "brgy_name": "Naddungan",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513037",
+        "brgy_name": "Nagatutuan",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513038",
+        "brgy_name": "Nassiping",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513039",
+        "brgy_name": "Newagac",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513040",
+        "brgy_name": "Palagao Norte",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513041",
+        "brgy_name": "Palagao Sur",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513042",
+        "brgy_name": "Piña Este",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513043",
+        "brgy_name": "Piña Weste",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513044",
+        "brgy_name": "San Vicente",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513045",
+        "brgy_name": "Santa Maria",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513046",
+        "brgy_name": "Sidem",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513047",
+        "brgy_name": "Santa Ana",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513048",
+        "brgy_name": "Tagumay",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513049",
+        "brgy_name": "Takiki",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513050",
+        "brgy_name": "Taligan",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513051",
+        "brgy_name": "Tanglagan",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513052",
+        "brgy_name": "T. Elizaga (Mabirbira)",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513053",
+        "brgy_name": "Tubungan Este",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513054",
+        "brgy_name": "Tubungan Weste",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513056",
+        "brgy_name": "Bolos Point",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021513057",
+        "brgy_name": "San Carlos",
+        "city_code": "021513",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514001",
+        "brgy_name": "Amunitan",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514002",
+        "brgy_name": "Batangan",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514003",
+        "brgy_name": "Baua",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514004",
+        "brgy_name": "Cabanbanan Norte",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514005",
+        "brgy_name": "Cabanbanan Sur",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514006",
+        "brgy_name": "Cabiraoan",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514007",
+        "brgy_name": "Callao",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514008",
+        "brgy_name": "Calayan",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514009",
+        "brgy_name": "Caroan",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514010",
+        "brgy_name": "Casitan",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514011",
+        "brgy_name": "Flourishing (Pob.)",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514012",
+        "brgy_name": "Ipil",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514013",
+        "brgy_name": "Isca",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514014",
+        "brgy_name": "Magrafil",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514015",
+        "brgy_name": "Minanga",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514016",
+        "brgy_name": "Rebecca (Nagbabalacan*)",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514017",
+        "brgy_name": "Paradise (Pob.)",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514018",
+        "brgy_name": "Pateng",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514019",
+        "brgy_name": "Progressive (Pob.)",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514020",
+        "brgy_name": "San Jose",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514021",
+        "brgy_name": "Santa Clara",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514022",
+        "brgy_name": "Santa Cruz",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514023",
+        "brgy_name": "Santa Maria",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514024",
+        "brgy_name": "Smart (Pob.)",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021514025",
+        "brgy_name": "Tapel",
+        "city_code": "021514",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515001",
+        "brgy_name": "Ajat (Pob.)",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515002",
+        "brgy_name": "Atulu",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515003",
+        "brgy_name": "Baculud",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515004",
+        "brgy_name": "Bayo",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515005",
+        "brgy_name": "Campo",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515006",
+        "brgy_name": "San Esteban (Capitan)",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515007",
+        "brgy_name": "Dumpao",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515009",
+        "brgy_name": "Gammad",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515010",
+        "brgy_name": "Santa Teresa (Gammad Sur)",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515011",
+        "brgy_name": "Garab",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515013",
+        "brgy_name": "Malabbac",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515014",
+        "brgy_name": "Manaoag (Aquiliquilao)",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515015",
+        "brgy_name": "Minanga Norte",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515016",
+        "brgy_name": "Minanga Sur",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515017",
+        "brgy_name": "Nattanzan (Pob.)",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515018",
+        "brgy_name": "Redondo",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515019",
+        "brgy_name": "Salamague",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515020",
+        "brgy_name": "San Isidro (Ugac West)",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515021",
+        "brgy_name": "San Lorenzo",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515022",
+        "brgy_name": "Santa Barbara",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515023",
+        "brgy_name": "Santa Rosa",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515024",
+        "brgy_name": "Santiago",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021515025",
+        "brgy_name": "San Vicente (Ugac East)",
+        "city_code": "021515",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516001",
+        "brgy_name": "Abagao",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516002",
+        "brgy_name": "Alaguia",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516003",
+        "brgy_name": "Bagumbayan",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516004",
+        "brgy_name": "Bangag",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516005",
+        "brgy_name": "Bical",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516006",
+        "brgy_name": "Bicud",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516007",
+        "brgy_name": "Binag",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516008",
+        "brgy_name": "Cabayabasan (Capacuan)",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516009",
+        "brgy_name": "Cagoran",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516010",
+        "brgy_name": "Cambong",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516011",
+        "brgy_name": "Catayauan",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516012",
+        "brgy_name": "Catugan",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516013",
+        "brgy_name": "Centro (Pob.)",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516014",
+        "brgy_name": "Cullit",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516015",
+        "brgy_name": "Dagupan",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516016",
+        "brgy_name": "Dalaya",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516017",
+        "brgy_name": "Fabrica",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516018",
+        "brgy_name": "Fusina",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516019",
+        "brgy_name": "Jurisdiction",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516020",
+        "brgy_name": "Lalafugan",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516021",
+        "brgy_name": "Logac",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516022",
+        "brgy_name": "Magallungon (Sta. Teresa*)",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516023",
+        "brgy_name": "Magapit",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516024",
+        "brgy_name": "Malanao",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516025",
+        "brgy_name": "Maxingal",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516026",
+        "brgy_name": "Naguilian",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516027",
+        "brgy_name": "Paranum",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516028",
+        "brgy_name": "Rosario",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516029",
+        "brgy_name": "San Antonio (Lafu)",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516030",
+        "brgy_name": "San Jose",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516031",
+        "brgy_name": "San Juan",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516032",
+        "brgy_name": "San Lorenzo",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516033",
+        "brgy_name": "San Mariano",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516034",
+        "brgy_name": "Santa Maria",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021516035",
+        "brgy_name": "Tucalana",
+        "city_code": "021516",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517001",
+        "brgy_name": "Aggunetan",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517002",
+        "brgy_name": "Alannay",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517003",
+        "brgy_name": "Battalan",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517005",
+        "brgy_name": "Calapangan Norte",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517006",
+        "brgy_name": "Calapangan Sur",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517007",
+        "brgy_name": "Callao Norte",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517008",
+        "brgy_name": "Callao Sur",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517009",
+        "brgy_name": "Cataliganan",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517010",
+        "brgy_name": "Finugo Norte",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517012",
+        "brgy_name": "Gabun",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517013",
+        "brgy_name": "Ignacio Jurado (Finugu Sur)",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517014",
+        "brgy_name": "Magsaysay",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517015",
+        "brgy_name": "Malinta",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517016",
+        "brgy_name": "Minanga Sur",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517017",
+        "brgy_name": "Minanga Norte",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517019",
+        "brgy_name": "Nicolas Agatep",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517020",
+        "brgy_name": "Peru",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517021",
+        "brgy_name": "Centro I (Pob.)",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517022",
+        "brgy_name": "San Pedro",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517023",
+        "brgy_name": "Sicalao",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517024",
+        "brgy_name": "Tagao",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517025",
+        "brgy_name": "Tucalan Passing",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517026",
+        "brgy_name": "Viga",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517027",
+        "brgy_name": "Cabatacan East (Duldugan*)",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517028",
+        "brgy_name": "Cabatacan West",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517029",
+        "brgy_name": "Nabannagan East",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517030",
+        "brgy_name": "Nabannagan West",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517031",
+        "brgy_name": "Centro II (Pob.)",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517032",
+        "brgy_name": "Centro III (Pob.)",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021517033",
+        "brgy_name": "New Orlins",
+        "city_code": "021517",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021518001",
+        "brgy_name": "Abanqueruan",
+        "city_code": "021518",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021518002",
+        "brgy_name": "Allasitan",
+        "city_code": "021518",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021518003",
+        "brgy_name": "Bagu",
+        "city_code": "021518",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021518004",
+        "brgy_name": "Balingit",
+        "city_code": "021518",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021518005",
+        "brgy_name": "Bidduang",
+        "city_code": "021518",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021518006",
+        "brgy_name": "Cabaggan",
+        "city_code": "021518",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021518007",
+        "brgy_name": "Capalalian",
+        "city_code": "021518",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021518008",
+        "brgy_name": "Casitan",
+        "city_code": "021518",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021518009",
+        "brgy_name": "Centro (Pob.)",
+        "city_code": "021518",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021518010",
+        "brgy_name": "Curva",
+        "city_code": "021518",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021518011",
+        "brgy_name": "Gattu",
+        "city_code": "021518",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021518012",
+        "brgy_name": "Masi",
+        "city_code": "021518",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021518013",
+        "brgy_name": "Nagattatan",
+        "city_code": "021518",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021518014",
+        "brgy_name": "Nagtupacan",
+        "city_code": "021518",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021518015",
+        "brgy_name": "San Juan",
+        "city_code": "021518",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021518016",
+        "brgy_name": "Santa Cruz",
+        "city_code": "021518",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021518017",
+        "brgy_name": "Tabba",
+        "city_code": "021518",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021518018",
+        "brgy_name": "Tupanna",
+        "city_code": "021518",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519001",
+        "brgy_name": "Aggugaddan",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519002",
+        "brgy_name": "Alimanao",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519003",
+        "brgy_name": "Baliuag",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519004",
+        "brgy_name": "Bical",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519005",
+        "brgy_name": "Bugatay",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519006",
+        "brgy_name": "Buyun",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519007",
+        "brgy_name": "Cabasan",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519008",
+        "brgy_name": "Cabbo",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519009",
+        "brgy_name": "Callao",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519010",
+        "brgy_name": "Camasi",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519011",
+        "brgy_name": "Centro (Pob.)",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519012",
+        "brgy_name": "Dodan",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519013",
+        "brgy_name": "Lapi",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519015",
+        "brgy_name": "Malibabag",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519016",
+        "brgy_name": "Manga",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519017",
+        "brgy_name": "Minanga",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519018",
+        "brgy_name": "Nabbabalayan",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519019",
+        "brgy_name": "Nanguilattan",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519020",
+        "brgy_name": "Nannarian",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519021",
+        "brgy_name": "Parabba",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519022",
+        "brgy_name": "Patagueleg",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519023",
+        "brgy_name": "Quibal",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519024",
+        "brgy_name": "San Roque (Litto)",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021519025",
+        "brgy_name": "Sisim",
+        "city_code": "021519",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021520001",
+        "brgy_name": "Apayao",
+        "city_code": "021520",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021520002",
+        "brgy_name": "Aquib",
+        "city_code": "021520",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021520003",
+        "brgy_name": "Dugayung",
+        "city_code": "021520",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021520004",
+        "brgy_name": "Gumarueng",
+        "city_code": "021520",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021520005",
+        "brgy_name": "Macapil",
+        "city_code": "021520",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021520006",
+        "brgy_name": "Maguilling",
+        "city_code": "021520",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021520007",
+        "brgy_name": "Minanga",
+        "city_code": "021520",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021520008",
+        "brgy_name": "Poblacion I",
+        "city_code": "021520",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021520011",
+        "brgy_name": "Santa Barbara",
+        "city_code": "021520",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021520012",
+        "brgy_name": "Santo Domingo",
+        "city_code": "021520",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021520013",
+        "brgy_name": "Sicatna",
+        "city_code": "021520",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021520014",
+        "brgy_name": "Villa Rey (San Gaspar*)",
+        "city_code": "021520",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021520015",
+        "brgy_name": "Warat",
+        "city_code": "021520",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021520016",
+        "brgy_name": "Baung",
+        "city_code": "021520",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021520017",
+        "brgy_name": "Calaoagan",
+        "city_code": "021520",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021520018",
+        "brgy_name": "Catarauan",
+        "city_code": "021520",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021520019",
+        "brgy_name": "Poblacion II",
+        "city_code": "021520",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021520020",
+        "brgy_name": "Villa Reyno",
+        "city_code": "021520",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521001",
+        "brgy_name": "Anagguan",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521002",
+        "brgy_name": "Anurturu",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521003",
+        "brgy_name": "Anungu",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521004",
+        "brgy_name": "Balungcanag",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521005",
+        "brgy_name": "Batu",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521006",
+        "brgy_name": "Cambabangan",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521007",
+        "brgy_name": "Capacuan",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521008",
+        "brgy_name": "Dunggan",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521009",
+        "brgy_name": "Duyun",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521010",
+        "brgy_name": "Gaddangao",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521011",
+        "brgy_name": "Gaggabutan East",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521012",
+        "brgy_name": "Illuru Norte",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521013",
+        "brgy_name": "Lattut",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521014",
+        "brgy_name": "Linno (Villa Cruz*)",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521015",
+        "brgy_name": "Liwan",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521016",
+        "brgy_name": "Mabbang",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521017",
+        "brgy_name": "Mauanan",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521018",
+        "brgy_name": "Masi (Zinundungan)",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521019",
+        "brgy_name": "Minanga",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521020",
+        "brgy_name": "Nanauatan",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521021",
+        "brgy_name": "Nanungaran",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521022",
+        "brgy_name": "Pasingan",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521023",
+        "brgy_name": "Poblacion",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521024",
+        "brgy_name": "San Juan (Zinundungan)",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521025",
+        "brgy_name": "Sinicking",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521026",
+        "brgy_name": "Battut",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521027",
+        "brgy_name": "Bural (Zinundungan)",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521028",
+        "brgy_name": "Gaggabutan West",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021521029",
+        "brgy_name": "Illuru Sur",
+        "city_code": "021521",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021522001",
+        "brgy_name": "Bangan",
+        "city_code": "021522",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021522002",
+        "brgy_name": "Callungan",
+        "city_code": "021522",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021522003",
+        "brgy_name": "Centro I (Pob.)",
+        "city_code": "021522",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021522004",
+        "brgy_name": "Centro II (Pob.)",
+        "city_code": "021522",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021522005",
+        "brgy_name": "Dacal",
+        "city_code": "021522",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021522006",
+        "brgy_name": "Dagueray",
+        "city_code": "021522",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021522008",
+        "brgy_name": "Dammang",
+        "city_code": "021522",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021522009",
+        "brgy_name": "Kittag",
+        "city_code": "021522",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021522010",
+        "brgy_name": "Langagan",
+        "city_code": "021522",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021522011",
+        "brgy_name": "Magacan",
+        "city_code": "021522",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021522012",
+        "brgy_name": "Marzan",
+        "city_code": "021522",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021522013",
+        "brgy_name": "Masisit",
+        "city_code": "021522",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021522014",
+        "brgy_name": "Nagrangtayan",
+        "city_code": "021522",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021522015",
+        "brgy_name": "Namuac",
+        "city_code": "021522",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021522016",
+        "brgy_name": "San Andres",
+        "city_code": "021522",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021522017",
+        "brgy_name": "Santiago",
+        "city_code": "021522",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021522018",
+        "brgy_name": "Santor",
+        "city_code": "021522",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021522019",
+        "brgy_name": "Tokitok",
+        "city_code": "021522",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021523001",
+        "brgy_name": "Casagan",
+        "city_code": "021523",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021523002",
+        "brgy_name": "Casambalangan (Port Irene)",
+        "city_code": "021523",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021523003",
+        "brgy_name": "Centro (Pob.)",
+        "city_code": "021523",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021523004",
+        "brgy_name": "Diora-Zinungan",
+        "city_code": "021523",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021523005",
+        "brgy_name": "Dungeg",
+        "city_code": "021523",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021523006",
+        "brgy_name": "Kapanikian",
+        "city_code": "021523",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021523007",
+        "brgy_name": "Marede",
+        "city_code": "021523",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021523008",
+        "brgy_name": "Palawig",
+        "city_code": "021523",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021523009",
+        "brgy_name": "Batu-Parada",
+        "city_code": "021523",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021523010",
+        "brgy_name": "Patunungan",
+        "city_code": "021523",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021523011",
+        "brgy_name": "Rapuli (Punti)",
+        "city_code": "021523",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021523012",
+        "brgy_name": "San Vicente (Fort)",
+        "city_code": "021523",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021523013",
+        "brgy_name": "Santa Clara",
+        "city_code": "021523",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021523014",
+        "brgy_name": "Santa Cruz",
+        "city_code": "021523",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021523015",
+        "brgy_name": "Visitacion (Pob.)",
+        "city_code": "021523",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021523016",
+        "brgy_name": "Tangatan",
+        "city_code": "021523",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021524001",
+        "brgy_name": "Cadongdongan",
+        "city_code": "021524",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021524002",
+        "brgy_name": "Capacuan",
+        "city_code": "021524",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021524003",
+        "brgy_name": "Centro I (Pob.)",
+        "city_code": "021524",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021524004",
+        "brgy_name": "Centro II (Pob.)",
+        "city_code": "021524",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021524005",
+        "brgy_name": "Macatel",
+        "city_code": "021524",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021524008",
+        "brgy_name": "Portabaga",
+        "city_code": "021524",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021524009",
+        "brgy_name": "San Juan",
+        "city_code": "021524",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021524010",
+        "brgy_name": "San Miguel",
+        "city_code": "021524",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021524011",
+        "brgy_name": "Salungsong",
+        "city_code": "021524",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021524012",
+        "brgy_name": "Sicul",
+        "city_code": "021524",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021525001",
+        "brgy_name": "Alucao",
+        "city_code": "021525",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021525002",
+        "brgy_name": "Buyun",
+        "city_code": "021525",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021525003",
+        "brgy_name": "Centro East (Pob.)",
+        "city_code": "021525",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021525004",
+        "brgy_name": "Dungeg",
+        "city_code": "021525",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021525005",
+        "brgy_name": "Luga",
+        "city_code": "021525",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021525006",
+        "brgy_name": "Masi",
+        "city_code": "021525",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021525007",
+        "brgy_name": "Mission",
+        "city_code": "021525",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021525011",
+        "brgy_name": "Simpatuyo",
+        "city_code": "021525",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021525012",
+        "brgy_name": "Villa",
+        "city_code": "021525",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021525013",
+        "brgy_name": "Aridawen",
+        "city_code": "021525",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021525014",
+        "brgy_name": "Caniugan",
+        "city_code": "021525",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021525015",
+        "brgy_name": "Centro West",
+        "city_code": "021525",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021525016",
+        "brgy_name": "Simbaluca",
+        "city_code": "021525",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526001",
+        "brgy_name": "Abariongan Ruar",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526002",
+        "brgy_name": "Abariongan Uneg",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526003",
+        "brgy_name": "Balagan",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526004",
+        "brgy_name": "Balanni",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526006",
+        "brgy_name": "Cabayo",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526007",
+        "brgy_name": "Calapangan",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526008",
+        "brgy_name": "Calassitan",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526009",
+        "brgy_name": "Campo",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526010",
+        "brgy_name": "Centro Norte (Pob.)",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526011",
+        "brgy_name": "Centro Sur (Pob.)",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526012",
+        "brgy_name": "Dungao",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526014",
+        "brgy_name": "Lattac",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526015",
+        "brgy_name": "Lipatan",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526016",
+        "brgy_name": "Lubo",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526017",
+        "brgy_name": "Mabitbitnong",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526018",
+        "brgy_name": "Mapitac",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526019",
+        "brgy_name": "Masical",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526020",
+        "brgy_name": "Matalao",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526021",
+        "brgy_name": "Nag-uma",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526022",
+        "brgy_name": "Namuccayan",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526023",
+        "brgy_name": "Niug Norte",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526024",
+        "brgy_name": "Niug Sur",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526025",
+        "brgy_name": "Palusao",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526026",
+        "brgy_name": "San Manuel",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526027",
+        "brgy_name": "San Roque",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526028",
+        "brgy_name": "Santa Felicitas",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526029",
+        "brgy_name": "Santa Maria",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526030",
+        "brgy_name": "Sidiran",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526031",
+        "brgy_name": "Tabang",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526032",
+        "brgy_name": "Tamucco",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021526033",
+        "brgy_name": "Virginia",
+        "city_code": "021526",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527001",
+        "brgy_name": "Andarayan North",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527002",
+        "brgy_name": "Lannig",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527003",
+        "brgy_name": "Bangag",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527004",
+        "brgy_name": "Bantay",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527005",
+        "brgy_name": "Basi East",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527006",
+        "brgy_name": "Bauan East",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527007",
+        "brgy_name": "Cadaanan",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527008",
+        "brgy_name": "Calamagui",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527009",
+        "brgy_name": "Carilucud",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527010",
+        "brgy_name": "Cattaran",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527011",
+        "brgy_name": "Centro Northeast (Pob.)",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527012",
+        "brgy_name": "Centro Northwest (Pob.)",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527013",
+        "brgy_name": "Centro Southeast (Pob.)",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527014",
+        "brgy_name": "Centro Southwest (Pob.)",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527015",
+        "brgy_name": "Lanna",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527016",
+        "brgy_name": "Lingu",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527017",
+        "brgy_name": "Maguirig",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527018",
+        "brgy_name": "Nabbotuan",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527019",
+        "brgy_name": "Nangalisan",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527020",
+        "brgy_name": "Natappian East",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527021",
+        "brgy_name": "Padul",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527022",
+        "brgy_name": "Palao",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527023",
+        "brgy_name": "Parug-parug",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527024",
+        "brgy_name": "Pataya",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527025",
+        "brgy_name": "Sampaguita",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527026",
+        "brgy_name": "Maddarulug (Santo Domingo)",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527030",
+        "brgy_name": "Ubong",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527033",
+        "brgy_name": "Dassun",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527034",
+        "brgy_name": "Furagui",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527035",
+        "brgy_name": "Gadu",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527036",
+        "brgy_name": "Iraga",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527037",
+        "brgy_name": "Andarayan South",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527038",
+        "brgy_name": "Basi West",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527039",
+        "brgy_name": "Bauan West",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527040",
+        "brgy_name": "Calillauan",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527041",
+        "brgy_name": "Gen. Eulogio Balao",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527042",
+        "brgy_name": "Natappian West",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021527043",
+        "brgy_name": "Malalam-Malacabibi",
+        "city_code": "021527",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528001",
+        "brgy_name": "Accusilian",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528002",
+        "brgy_name": "Alabiao",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528003",
+        "brgy_name": "Alabug",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528004",
+        "brgy_name": "Angang",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528005",
+        "brgy_name": "Bagumbayan",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528006",
+        "brgy_name": "Barancuag",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528007",
+        "brgy_name": "Battung",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528008",
+        "brgy_name": "Bicok",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528009",
+        "brgy_name": "Bugnay",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528010",
+        "brgy_name": "Balagao",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528011",
+        "brgy_name": "Cagumitan",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528012",
+        "brgy_name": "Cato",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528013",
+        "brgy_name": "Culong",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528014",
+        "brgy_name": "Dagupan",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528015",
+        "brgy_name": "Fugu",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528016",
+        "brgy_name": "Lakambini",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528017",
+        "brgy_name": "Lallayug",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528019",
+        "brgy_name": "Malumin",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528020",
+        "brgy_name": "Mambacag",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528021",
+        "brgy_name": "San Vicente (Maleg)",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528022",
+        "brgy_name": "Mungo",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528023",
+        "brgy_name": "Naruangan",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528024",
+        "brgy_name": "Palca",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528025",
+        "brgy_name": "Pata",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528026",
+        "brgy_name": "San Juan",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528027",
+        "brgy_name": "San Luis (Gurengad)",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528028",
+        "brgy_name": "Santo Tomas",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528029",
+        "brgy_name": "Taribubu",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528030",
+        "brgy_name": "Villa Laida",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528031",
+        "brgy_name": "Poblacion I (Ward I Centro)",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528032",
+        "brgy_name": "Poblacion II (Ward II Centro)",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021528033",
+        "brgy_name": "Malalinta",
+        "city_code": "021528",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529001",
+        "brgy_name": "Annafunan East",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529002",
+        "brgy_name": "Atulayan Norte",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529003",
+        "brgy_name": "Bagay",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529005",
+        "brgy_name": "Centro 1 (Pob.)",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529006",
+        "brgy_name": "Centro 4 (Pob.)",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529007",
+        "brgy_name": "Centro 5 (Pob.)",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529008",
+        "brgy_name": "Centro 6 (Pob.)",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529009",
+        "brgy_name": "Centro 7 (Pob.)",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529010",
+        "brgy_name": "Centro 8 (Pob.)",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529011",
+        "brgy_name": "Centro 9 (Pob.)",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529013",
+        "brgy_name": "Centro 10 (Pob.)",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529014",
+        "brgy_name": "Centro 11 (Pob.)",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529015",
+        "brgy_name": "Buntun",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529016",
+        "brgy_name": "Caggay",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529017",
+        "brgy_name": "Capatan",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529018",
+        "brgy_name": "Carig",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529019",
+        "brgy_name": "Caritan Norte",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529020",
+        "brgy_name": "Caritan Sur",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529021",
+        "brgy_name": "Cataggaman Nuevo",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529022",
+        "brgy_name": "Cataggaman Viejo",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529023",
+        "brgy_name": "Gosi Norte",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529024",
+        "brgy_name": "Larion Alto",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529025",
+        "brgy_name": "Larion Bajo",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529026",
+        "brgy_name": "Libag Norte",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529027",
+        "brgy_name": "Linao East",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529029",
+        "brgy_name": "Nambbalan Norte",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529030",
+        "brgy_name": "Pallua Norte",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529031",
+        "brgy_name": "Pengue (Pengue-Ruyu)",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529032",
+        "brgy_name": "Tagga",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529033",
+        "brgy_name": "Tanza",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529034",
+        "brgy_name": "Ugac Norte",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529035",
+        "brgy_name": "Centro 2 (Pob.)",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529036",
+        "brgy_name": "Centro 3 (Pob.)",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529037",
+        "brgy_name": "Centro 12 (Pob.)",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529038",
+        "brgy_name": "Annafunan West",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529039",
+        "brgy_name": "Atulayan Sur",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529040",
+        "brgy_name": "Caritan Centro",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529041",
+        "brgy_name": "Cataggaman Pardo",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529042",
+        "brgy_name": "Dadda",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529043",
+        "brgy_name": "Gosi Sur",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529044",
+        "brgy_name": "Leonarda",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529045",
+        "brgy_name": "Libag Sur",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529046",
+        "brgy_name": "Linao Norte",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529047",
+        "brgy_name": "Linao West",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529048",
+        "brgy_name": "Nambbalan Sur",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529049",
+        "brgy_name": "Pallua Sur",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529050",
+        "brgy_name": "Reyes",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529051",
+        "brgy_name": "San Gabriel",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    },
+    {
+        "brgy_code": "021529052",
+        "brgy_name": "Ugac Sur",
+        "city_code": "021529",
+        "province_code": "0215",
+        "region_code": "02"
+    }
+]
